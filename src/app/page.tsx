@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import RequestDebugger from '../components/RequestDebugger';
 import CookieTester from '../components/CookieTester';
+import SearchVariantTester from '../components/SearchVariantTester';
 
 export default function Home() {
 	return (
@@ -16,7 +17,8 @@ export default function Home() {
 				/>
 			</header>
 
-			<main className="w-full">
+			<main className="w-full space-y-8">
+				<SearchVariantTester />
 				<CookieTester />
 				<RequestDebugger />
 			</main>
